@@ -20,16 +20,18 @@ export default function ContactPage() {
            <form className="space-y-12">
               <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
                  <div className="space-y-2">
-                    <label className="text-label-sm font-bold text-on-surface/40 uppercase">Full Name</label>
+                    <label htmlFor="full-name" className="text-label-sm font-bold text-on-surface/40 uppercase">Full Name</label>
                     <input
+                      id="full-name"
                       type="text"
                       placeholder="Jane Doe"
                       className="w-full bg-transparent border-b border-divider py-4 text-body-md focus:outline-none focus:border-primary focus:border-b-2 transition-all placeholder:text-on-surface/20"
                     />
                  </div>
                  <div className="space-y-2">
-                    <label className="text-label-sm font-bold text-on-surface/40 uppercase">Email Address</label>
+                    <label htmlFor="email" className="text-label-sm font-bold text-on-surface/40 uppercase">Email Address</label>
                     <input
+                      id="email"
                       type="email"
                       placeholder="jane@example.com"
                       className="w-full bg-transparent border-b border-divider py-4 text-body-md focus:outline-none focus:border-primary focus:border-b-2 transition-all placeholder:text-on-surface/20"
@@ -38,8 +40,9 @@ export default function ContactPage() {
               </div>
 
               <div className="space-y-2">
-                 <label className="text-label-sm font-bold text-on-surface/40 uppercase">Subject</label>
+                 <label htmlFor="subject" className="text-label-sm font-bold text-on-surface/40 uppercase">Subject</label>
                  <input
+                    id="subject"
                     type="text"
                     placeholder="Project Inquiry"
                     className="w-full bg-transparent border-b border-divider py-4 text-body-md focus:outline-none focus:border-primary focus:border-b-2 transition-all placeholder:text-on-surface/20"
@@ -47,8 +50,9 @@ export default function ContactPage() {
               </div>
 
               <div className="space-y-2">
-                 <label className="text-label-sm font-bold text-on-surface/40 uppercase">Message</label>
+                 <label htmlFor="message" className="text-label-sm font-bold text-on-surface/40 uppercase">Message</label>
                  <textarea
+                    id="message"
                     rows={4}
                     placeholder="Tell us about your project..."
                     className="w-full bg-transparent border-b border-divider py-4 text-body-md focus:outline-none focus:border-primary focus:border-b-2 transition-all placeholder:text-on-surface/20 resize-none"

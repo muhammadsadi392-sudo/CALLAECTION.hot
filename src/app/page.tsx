@@ -53,48 +53,56 @@ export default function HomePage() {
 
         <div className="grid grid-cols-1 md:grid-cols-12 gap-bento-gap">
           {/* Project 1 - 8 cols */}
-          <BentoCard className="md:col-span-8 min-h-[500px] group cursor-pointer">
-            <div className="space-y-4 mb-8">
-              <span className="text-label-sm text-primary font-bold">01 / MOBILE APP</span>
-              <h3 className="text-display-lg">Luxe Commerce</h3>
-            </div>
-            <div className="flex-grow bg-white/50 rounded-xl border border-divider p-8 overflow-hidden">
-               <div className="w-full h-full bg-surface rounded-lg translate-y-12 group-hover:translate-y-8 transition-transform duration-500" />
-            </div>
-          </BentoCard>
+          <Link href="/work/luxe-commerce" className="md:col-span-8 flex">
+            <BentoCard className="w-full min-h-[500px] group cursor-pointer">
+              <div className="space-y-4 mb-8">
+                <span className="text-label-sm text-primary font-bold">01 / MOBILE APP</span>
+                <h3 className="text-display-lg">Luxe Commerce</h3>
+              </div>
+              <div className="flex-grow bg-white/50 rounded-xl border border-divider p-8 overflow-hidden">
+                <div className="w-full h-full bg-surface rounded-lg translate-y-12 group-hover:translate-y-8 transition-transform duration-500" />
+              </div>
+            </BentoCard>
+          </Link>
 
           {/* Project 2 - 4 cols */}
-          <BentoCard className="md:col-span-4 min-h-[500px] group cursor-pointer">
-             <div className="space-y-4 mb-8">
-              <span className="text-label-sm text-primary font-bold">02 / BRANDING</span>
-              <h3 className="text-headline-lg">Neo-Finance</h3>
-            </div>
-            <div className="flex-grow flex items-center justify-center">
-               <div className="w-32 h-32 bg-primary rounded-full group-hover:scale-110 transition-transform duration-500" />
-            </div>
-          </BentoCard>
+          <Link href="/work/neo-finance" className="md:col-span-4 flex">
+            <BentoCard className="w-full min-h-[500px] group cursor-pointer">
+               <div className="space-y-4 mb-8">
+                <span className="text-label-sm text-primary font-bold">02 / BRANDING</span>
+                <h3 className="text-headline-lg">Neo-Finance</h3>
+              </div>
+              <div className="flex-grow flex items-center justify-center">
+                 <div className="w-32 h-32 bg-primary rounded-full group-hover:scale-110 transition-transform duration-500" />
+              </div>
+            </BentoCard>
+          </Link>
 
           {/* Project 3 - 6 cols */}
-          <BentoCard className="md:col-span-6 min-h-[400px] group cursor-pointer">
-            <div className="space-y-4 mb-8">
-              <span className="text-label-sm text-primary font-bold">03 / WEB PLATFORM</span>
-              <h3 className="text-headline-lg">Cloud Architect</h3>
-            </div>
-            <div className="flex-grow bg-on-inverse-surface border border-divider rounded-xl" />
-          </BentoCard>
+          <Link href="/work/cloud-architect" className="md:col-span-6 flex">
+            <BentoCard className="w-full min-h-[400px] group cursor-pointer">
+              <div className="space-y-4 mb-8">
+                <span className="text-label-sm text-primary font-bold">03 / WEB PLATFORM</span>
+                <h3 className="text-headline-lg">Cloud Architect</h3>
+              </div>
+              <div className="flex-grow bg-on-inverse-surface border border-divider rounded-xl" />
+            </BentoCard>
+          </Link>
 
           {/* Project 4 - 6 cols */}
-          <BentoCard className="md:col-span-6 min-h-[400px] group cursor-pointer">
-            <div className="space-y-4 mb-8">
-              <span className="text-label-sm text-primary font-bold">04 / DASHBOARD</span>
-              <h3 className="text-headline-lg">Quantum Metrics</h3>
-            </div>
-            <div className="flex-grow grid grid-cols-3 gap-2">
-               {[1,2,3,4,5,6,7,8,9].map(i => (
-                 <div key={i} className="bg-surface rounded group-hover:scale-95 transition-transform duration-300" />
-               ))}
-            </div>
-          </BentoCard>
+          <Link href="/work/quantum-metrics" className="md:col-span-6 flex">
+            <BentoCard className="w-full min-h-[400px] group cursor-pointer">
+              <div className="space-y-4 mb-8">
+                <span className="text-label-sm text-primary font-bold">04 / DASHBOARD</span>
+                <h3 className="text-headline-lg">Quantum Metrics</h3>
+              </div>
+              <div className="flex-grow grid grid-cols-3 gap-2">
+                 {[1,2,3,4,5,6,7,8,9].map(i => (
+                   <div key={i} className="bg-surface rounded group-hover:scale-95 transition-transform duration-300" />
+                 ))}
+              </div>
+            </BentoCard>
+          </Link>
         </div>
       </section>
 

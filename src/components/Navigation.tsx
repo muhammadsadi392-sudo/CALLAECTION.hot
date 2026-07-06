@@ -29,11 +29,13 @@ export default function Navigation() {
               key={link.name}
               href={link.href}
               className={`relative text-label-md font-semibold transition-colors hover:text-primary ${
-                pathname === link.href ? "text-on-surface" : "text-on-surface/60"
+                (link.href === "/" ? pathname === "/" || pathname.startsWith("/work") : pathname === link.href)
+                ? "text-on-surface"
+                : "text-on-surface/60"
               }`}
             >
               {link.name}
-              {pathname === link.href && (
+              {((link.href === "/" ? pathname === "/" || pathname.startsWith("/work") : pathname === link.href)) && (
                 <span className="absolute -bottom-1 left-1/2 -translate-x-1/2 w-1 h-1 bg-primary rounded-full" />
               )}
             </Link>
@@ -67,9 +69,16 @@ export default function Navigation() {
               key={link.name}
               href={link.href}
               onClick={() => setIsOpen(false)}
-              className="text-display-lg font-bold"
+              className={`relative text-display-lg font-bold transition-colors ${
+                (link.href === "/" ? pathname === "/" || pathname.startsWith("/work") : pathname === link.href)
+                ? "text-primary"
+                : "text-on-surface"
+              }`}
             >
               {link.name}
+              {(link.href === "/" ? pathname === "/" || pathname.startsWith("/work") : pathname === link.href) && (
+                <span className="absolute -left-8 top-1/2 -translate-y-1/2 w-3 h-3 bg-primary rounded-full" />
+              )}
             </Link>
           ))}
           <button
